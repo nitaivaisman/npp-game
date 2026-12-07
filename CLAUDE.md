@@ -26,8 +26,9 @@ and Noam are building together.
 4. Commit as `sync: compiler from GitLab @ <short-sha>` and push to GitHub.
 
 ## Linked tools
-- Trello: project board (to be set up for the game).
-- Google Drive: project folder (to be set up).
+- Trello: "N++ Game" board — https://trello.com/b/W4wxMyJZ/n-game
+  (lists: Backlog, To Do, In Progress, Done)
+- Google Drive: "N++ Game" folder — https://drive.google.com/drive/folders/1gOql5OGb8Vpon3oQSlnMNksgdMYASalO
 - Google Classroom: not connected.
 
 ## Build
