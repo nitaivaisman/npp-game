@@ -10,6 +10,7 @@ semi-compiled language (compiler + bytecode interpreter).
 | `Interpreter/` | N++ bytecode VM (shared project) |
 | `Disassembler/` | Bytecode disassembler (shared project) |
 | `Game/` | The game add-on (this project) |
+| `docs/` | [N++ design document](docs/NPP_Project_Design.md) and [game description](docs/Game_Description.md) |
 
 ## Build
 ```
