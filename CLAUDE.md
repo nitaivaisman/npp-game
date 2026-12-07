@@ -20,10 +20,10 @@ and Noam are building together.
    shared folders are overwritten with upstream — keep game changes out of them.
 
 ## Syncing from GitLab
-1. Pull the latest upstream (clone/fetch or a downloaded zip — read-only).
+1. gitlab.com is blocked from the Claude workspace: Nitai attaches a zip of the whole repo for each sync.
 2. Replace `Compiler/`, `Interpreter/` and top-level shared files with upstream's.
-3. Leave `Game/`, `CLAUDE.md` and this repo's README sections intact.
-4. Commit as `sync: compiler from GitLab @ <short-sha>` and push to GitHub.
+3. Leave `Game/`, `CLAUDE.md`, `README.md` and `.gitignore` intact; upstream README goes to `NPP_README.md`. Skip build dirs (`build/`, `bin/`, `cmake-build-*`).
+4. Commit as `sync: compiler from GitLab (<date>)` and push to GitHub.
 
 ## Linked tools
 - Trello: "N++ Game" board — https://trello.com/b/W4wxMyJZ/n-game

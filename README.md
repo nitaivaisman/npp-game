@@ -6,8 +6,9 @@ semi-compiled language (compiler + bytecode interpreter).
 ## Layout
 | Folder | What's in it |
 |---|---|
-| `Compiler/` | N++ compiler (shared project with Noam Ron) |
+| `Compiler/` | N++ compiler (shared project with Noam Ron) — see [NPP_README.md](NPP_README.md) |
 | `Interpreter/` | N++ bytecode VM (shared project) |
+| `Disassembler/` | Bytecode disassembler (shared project) |
 | `Game/` | The game add-on (this project) |
 
 ## Build
